@@ -1,0 +1,11 @@
+../bsp/ds1307.c:23:9:ds1307_init	1
+../bsp/ds1307.c:45:6:ds1307_set_current_time	3
+../bsp/ds1307.c:68:6:ds1307_set_current_date	1
+../bsp/ds1307.c:79:6:ds1307_get_current_time	2
+../bsp/ds1307.c:104:6:ds1307_get_current_date	1
+../bsp/ds1307.c:109:13:ds1307_i2c_pin_config	1
+../bsp/ds1307.c:142:13:ds1307_i2c_config	1
+../bsp/ds1307.c:151:13:ds1307_write	1
+../bsp/ds1307.c:159:16:ds1307_read	1
+../bsp/ds1307.c:170:16:binary_to_bcd	2
+../bsp/ds1307.c:186:16:bcd_to_binary	1

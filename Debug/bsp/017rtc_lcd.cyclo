@@ -1,0 +1,8 @@
+../bsp/017rtc_lcd.c:19:6:init_systick_timer	1
+../bsp/017rtc_lcd.c:43:7:get_day_of_week	1
+../bsp/017rtc_lcd.c:49:6:number_to_string	4
+../bsp/017rtc_lcd.c:64:7:time_to_string	1
+../bsp/017rtc_lcd.c:82:7:date_to_string	1
+../bsp/017rtc_lcd.c:98:13:mdelay	2
+../bsp/017rtc_lcd.c:105:5:main	4
+../bsp/017rtc_lcd.c:172:6:SysTick_Handler	3
